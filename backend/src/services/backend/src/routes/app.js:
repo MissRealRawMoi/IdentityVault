@@ -1,0 +1,2 @@
+const irisRoutes = require("./routes/irisRoutes");
+app.use("/iris", irisRoutes);
